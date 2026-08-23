@@ -1,5 +1,3 @@
-
-
 # Get to know about Oodles Metasearch Engine
 
 ![Oodles Logo](https://stenoip.github.io/oodles/logo.png)
