@@ -1,4 +1,4 @@
-# The First App of Stenoip Company!
+# Return on News Years 2027 for The First App of Stenoip Company!
 
 ![Oodles Logo](https://stenoip.github.io/oodles/logo.png)
 
@@ -12,8 +12,11 @@ But this repo is for the **app** edition of Oodles. It you want to learn about
 Oodles itself, visit the official repo: [stenoip/oodles](https://github.com/stenoip/oodles)
 
 
+And as always, thank you for being part of this 5th anniversary. It really means alot to us!
 
----
+
+
+--
 
 
 ### The alternative to Google
