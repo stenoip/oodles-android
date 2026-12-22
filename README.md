@@ -1,4 +1,4 @@
-# Get to know about Oodles Metasearch Engine
+# The First App of Stenoip Company!
 
 ![Oodles Logo](https://stenoip.github.io/oodles/logo.png)
 
@@ -20,6 +20,6 @@ Oodles itself, visit the official repo: [stenoip/oodles](https://github.com/sten
 
 The Oodles App comes with a search widget, analytics from your metasearch, superior image searching and MORE!
 
-* *Note, the app is in its infancy! Stay tuned to more updates and report bugs to: customerserviceforstenoip@gmail.com*
+* *Note, Stay tuned to more updates and report bugs to: customerserviceforstenoip@gmail.com*
 
   Download Oodles for Android in the Releases section
