@@ -1,4 +1,4 @@
-# Return on News Years 2027 for The First App of Stenoip Company!
+# Return on New Years 2027 for The First App of Stenoip Company!
 
 ![Oodles Logo](https://stenoip.github.io/oodles/logo.png)
 
